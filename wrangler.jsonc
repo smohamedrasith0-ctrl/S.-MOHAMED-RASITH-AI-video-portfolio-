@@ -1,0 +1,9 @@
+{
+  "name": "s--mohamed-rasith-ai-video-portfolio",
+  "compatibility_date": "2026-12-05",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
